@@ -16,9 +16,9 @@ Example:
 ```json
 {
   "camera_id": 2,
-  "source": "../videos/home_2.MOV",
-  "lat": 22.3057,
-  "lng": 114.2509,
+  "source": "../videos/sample.mp4",
+  "lat": 22.3180,
+  "lng": 114.1680,
   "label": "Zone B"
 }
 ```

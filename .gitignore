@@ -77,9 +77,9 @@ mobile/.cxx/
 # ── Accidental root-level Android artefacts ─────────────
 /build/
 
-# ── Generated / large documents ─────────────────────────
-docs/*.docx
-docs/*.pdf
+# ── Private / local-only materials (reports, screenshots) ─
+docs/
+assets/
 
 # ── Temporary files ─────────────────────────────────────
 tmp/

@@ -47,7 +47,7 @@ const MapClickHandler: React.FC<{
 };
 
 const MapView: React.FC<MapViewProps> = ({
-  center = [22.3060, 114.2510], // default to detection area; user can pan freely
+  center = [22.3193, 114.1694], // default map centre; override via cameras.json
   zoom = 17,
 }) => {
   const [staff, setStaff] = useState<Staff[]>([]);

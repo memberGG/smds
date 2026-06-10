@@ -28,8 +28,6 @@ FYP/
 ├── frontend/         # React web console (map, dashboard, AI panel)
 ├── mobile/           # Android staff app (Kotlin / Jetpack Compose)
 ├── videos/           # Place your camera footage here (not in repo)
-├── assets/           # Report diagrams and screenshots
-├── docs/             # API docs, reports, presentation materials
 ├── start.command     # One-click launch (macOS)
 ├── start.bat         # One-click launch (Windows)
 ├── install.command   # One-click setup (macOS)
@@ -114,15 +112,15 @@ Edit `backend/cameras.json`:
   {
     "camera_id": 1,
     "source": "0",
-    "lat": 22.3064,
-    "lng": 114.2512,
+    "lat": 22.3193,
+    "lng": 114.1694,
     "label": "Zone A"
   },
   {
     "camera_id": 2,
-    "source": "../videos/home_2.MOV",
-    "lat": 22.3057,
-    "lng": 114.2509,
+    "source": "../videos/sample.mp4",
+    "lat": 22.3180,
+    "lng": 114.1680,
     "label": "Zone B"
   }
 ]
@@ -145,18 +143,7 @@ Set the backend server IP in the app to your machine's LAN address (e.g. `192.16
 
 ## API Documentation
 
-See [docs/API.md](docs/API.md) for the full REST and WebSocket reference.
-
----
-
-## Documentation
-
-| File | Description |
-|------|-------------|
-| [docs/API.md](docs/API.md) | REST & WebSocket API reference |
-| [docs/FULL_REPORT.html](docs/FULL_REPORT.html) | Full FYP technical report (print to PDF) |
-| [docs/FYP_PRESENTATION.html](docs/FYP_PRESENTATION.html) | Reveal.js presentation slides |
-| [WINDOWS_README.md](WINDOWS_README.md) | Windows setup guide |
+See [API.md](API.md) for the full REST and WebSocket reference.
 
 ---
 
@@ -182,5 +169,4 @@ See [docs/API.md](docs/API.md) for the full REST and WebSocket reference.
 
 ## License
 
-This project was developed as a Final Year Project (FYP) at HKIVE.  
-For academic and educational use. Contact the author for commercial licensing.
+For academic and educational use.

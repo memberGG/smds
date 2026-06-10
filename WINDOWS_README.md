@@ -94,15 +94,15 @@ Edit `backend\cameras.json` to configure your camera sources:
   {
     "camera_id": 1,
     "source": "../videos/your_video.mp4",
-    "lat": 22.3064,
-    "lng": 114.2512,
+    "lat": 22.3193,
+    "lng": 114.1694,
     "label": "Zone A"
   },
   {
     "camera_id": 2,
     "source": "../videos/another_video.mp4",
-    "lat": 22.3057,
-    "lng": 114.2509,
+    "lat": 22.3180,
+    "lng": 114.1680,
     "label": "Zone B"
   }
 ]
@@ -138,9 +138,7 @@ FYP/
 │   └── package.json            ← Node.js dependencies
 │
 ├── mobile/                     ← Android app (Kotlin)
-├── videos/                     ← Place video files here
-├── assets/                     ← Generated images for reports
-└── docs/                       ← Reports and documentation
+└── videos/                     ← Place video files here
 ```
 
 ---
