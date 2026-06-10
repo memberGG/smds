@@ -1,0 +1,87 @@
+# ── Python ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# ── Node.js ─────────────────────────────────────────────
+node_modules/
+dist/
+build/
+.npm
+.eslintcache
+
+# ── Environment & secrets ───────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── IDE & OS ────────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/
+.cursor/
+.mcp.json
+*.swp
+*.swo
+*~
+
+# ── Logs ────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Database (generated at runtime) ─────────────────────
+backend/instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# ── ML models (auto-downloaded on first run) ────────────
+*.pt
+*.weights
+backend/.lwcc/
+backend/yolo_models/
+
+# ── Video files (user-provided, not in repo) ────────────
+videos/*
+!videos/README.md
+!videos/.gitkeep
+
+# ── Android / Gradle (build artefacts) ──────────────────
+.gradle/
+local.properties
+mobile/local.properties
+mobile/.gradle/
+mobile/app/build/
+mobile/build/
+mobile/.kotlin/
+mobile/captures/
+mobile/.externalNativeBuild/
+mobile/.cxx/
+*.iml
+*.apk
+*.aab
+
+# ── Accidental root-level Android artefacts ─────────────
+/build/
+
+# ── Generated / large documents ─────────────────────────
+docs/*.docx
+docs/*.pdf
+
+# ── Temporary files ─────────────────────────────────────
+tmp/
+temp/
+*.tmp

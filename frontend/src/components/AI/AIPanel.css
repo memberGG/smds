@@ -1,0 +1,338 @@
+/* ==================== AI Panel Container ==================== */
+.ai-panel {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+}
+
+/* ── Header ── */
+.ai-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px 8px;
+  background: linear-gradient(135deg, #1a1f36 0%, #2d3a6e 100%);
+}
+
+.ai-panel-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.ai-badge {
+  background: #6366f1;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}
+
+/* ── Tabs ── */
+.ai-tabs {
+  display: flex;
+  border-bottom: 1px solid #e5e7eb;
+  background: #f9fafb;
+}
+
+.ai-tab {
+  flex: 1;
+  position: relative;
+  padding: 8px 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #6b7280;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: color 0.15s, background 0.15s;
+}
+
+.ai-tab:hover {
+  color: #374151;
+  background: #f3f4f6;
+}
+
+.ai-tab.active {
+  color: #4f46e5;
+  background: #fff;
+  border-bottom: 2px solid #4f46e5;
+}
+
+.tab-alert-dot {
+  position: absolute;
+  top: 6px;
+  right: 14px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ef4444;
+}
+
+/* ── Tab Content ── */
+.ai-tab-content {
+  padding: 12px;
+}
+
+.ai-loading,
+.ai-empty {
+  text-align: center;
+  padding: 16px 8px;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.ai-empty-hint {
+  font-size: 11px;
+  color: #d1d5db;
+  margin-top: 4px;
+}
+
+/* ==================== Prediction Tab ==================== */
+.pred-count-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.pred-count-box {
+  flex: 1;
+  text-align: center;
+  padding: 8px 4px;
+  background: #f9fafb;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.pred-count-box.predicted {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.pred-count-val {
+  font-size: 26px;
+  font-weight: 700;
+  color: #111827;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.pred-count-label {
+  font-size: 10px;
+  color: #6b7280;
+  margin-top: 3px;
+  font-weight: 500;
+}
+
+.pred-trend-arrow {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.trend-up    { color: #ef4444; }
+.trend-down  { color: #22c55e; }
+.trend-stable{ color: #6b7280; }
+
+/* Trend label + model info */
+.pred-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.pred-trend-label {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pred-model-info {
+  font-size: 10px;
+  color: #9ca3af;
+}
+
+/* ── Mini Bar Chart ── */
+.mini-chart-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 10px;
+  padding: 8px;
+  background: #f9fafb;
+  border-radius: 8px;
+  border: 1px solid #f3f4f6;
+  overflow-x: auto;
+}
+
+.mini-chart-svg {
+  overflow: visible;
+}
+
+.bar-real {
+  fill: #6366f1;
+  opacity: 0.85;
+}
+
+.bar-predicted {
+  fill: #93c5fd;
+  opacity: 0.9;
+  stroke: #3b82f6;
+  stroke-width: 1;
+  stroke-dasharray: 2 1;
+}
+
+.bar-label {
+  font-size: 9px;
+  fill: #374151;
+  font-weight: 600;
+}
+
+.bar-time-label {
+  font-size: 8px;
+  fill: #9ca3af;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 12px;
+  font-size: 10px;
+  color: #6b7280;
+}
+
+.legend-real { color: #6366f1; font-weight: 600; }
+.legend-pred { color: #93c5fd; font-weight: 600; }
+
+/* ── AI Description ── */
+.pred-description {
+  display: flex;
+  gap: 8px;
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.ai-desc-icon {
+  display: none;
+}
+
+.pred-description p {
+  margin: 0;
+  font-size: 11.5px;
+  color: #0369a1;
+  line-height: 1.6;
+}
+
+/* ==================== Event List Tab ==================== */
+.events-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.events-toolbar-label {
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+.event-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 320px;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+.event-list::-webkit-scrollbar {
+  width: 4px;
+}
+.event-list::-webkit-scrollbar-thumb {
+  background: #e5e7eb;
+  border-radius: 2px;
+}
+
+.event-item {
+  border-radius: 8px;
+  padding: 9px 11px;
+  border: 1px solid transparent;
+  background: #f9fafb;
+}
+
+/* Severity colours */
+.event-item.sev-low      { border-color: #d1fae5; background: #f0fdf4; }
+.event-item.sev-medium   { border-color: #fef9c3; background: #fefce8; }
+.event-item.sev-high     { border-color: #fed7aa; background: #fff7ed; }
+.event-item.sev-critical { border-color: #fecaca; background: #fef2f2; }
+
+.event-item-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 5px;
+}
+
+.event-type-label {
+  font-size: 10px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.event-severity-badge {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: 20px;
+}
+
+.event-severity-badge.sev-low      { background: #bbf7d0; color: #166534; }
+.event-severity-badge.sev-medium   { background: #fef08a; color: #854d0e; }
+.event-severity-badge.sev-high     { background: #fdba74; color: #7c2d12; }
+.event-severity-badge.sev-critical { background: #fca5a5; color: #7f1d1d; }
+
+.event-time {
+  margin-left: auto;
+  font-size: 10px;
+  color: #9ca3af;
+  white-space: nowrap;
+}
+
+.event-description {
+  margin: 0;
+  font-size: 12px;
+  color: #374151;
+  line-height: 1.55;
+}
+
+/* Congestion mini bar */
+.event-congestion-bar {
+  height: 3px;
+  background: #f3f4f6;
+  border-radius: 2px;
+  margin-top: 7px;
+  overflow: hidden;
+}
+
+.event-congestion-fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}

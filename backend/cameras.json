@@ -1,0 +1,16 @@
+[
+  {
+    "camera_id": 1,
+    "source": "0",
+    "lat": 22.3064,
+    "lng": 114.2512,
+    "label": "Zone A"
+  },
+  {
+    "camera_id": 2,
+    "source": "../videos/home_2.MOV",
+    "lat": 22.3057,
+    "lng": 114.2509,
+    "label": "Zone B"
+  }
+]
